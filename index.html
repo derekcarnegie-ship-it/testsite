@@ -352,6 +352,8 @@ a.work-card:hover .work-card-img img{transform:scale(1.04)}
 .stories-date,#lb-text .stories-date{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.8rem}
 .stories-text p{font-size:.8rem;line-height:1.6;color:var(--muted);margin-bottom:.55rem}
 .stories-text p:last-child{margin-bottom:0}
+.stories-text a,#lb-text a{color:inherit;text-decoration:underline;text-decoration-color:rgba(181,134,58,.6);text-underline-offset:2px;transition:text-decoration-color .2s}
+.stories-text a:hover,#lb-text a:hover{text-decoration-color:var(--accent)}
 .stories-slide:hover img{transform:scale(1.02)}
 .stories-slide:focus{outline:none}
 .stories-slide:focus-visible img{outline:2px solid rgba(181,134,58,.6);outline-offset:2px}
@@ -894,6 +896,21 @@ footer{background:var(--hero-bg);border-top:1px solid var(--hero-line);padding:1
 
       <div class="stories-viewport">
         <div class="stories-track">
+
+          <article class="stories-slide"
+                   onclick="openLightbox('lost_aid_v1.mp4','video',this)"
+                   role="button" tabindex="0"
+                   aria-label="Open Budgeting for lost aid visualisation">
+            <div class="stories-media"><img src="thumb_lost_aid.jpg" alt="Map of sub-Saharan African budget responses to falling aid"></div>
+            <div class="stories-text">
+              <h3>Budgeting for lost aid</h3>
+              <p class="stories-date">17 November 2026</p>
+              <p>How to respond to lost aid?</p>
+              <p>Last year&rsquo;s fall in foreign aid was the largest drop on record. Official development assistance from DAC members fell by 23% in 2025. It is projected to fall further this year.</p>
+              <p>Aid accounted for 3% of GDP in sub-Saharan Africa. While much of what was cut did not pass through government budgets, especially in health, new fiscal challenges are being noted in many countries. The Center for Global Development reviewed the 2026 budgets of 40 sub-Saharan African countries to see how governments are responding. The answer is mixed. Some are responding with new revenue measures, others are cutting taxes, and a few expect a recovery in ODA.</p>
+              <p>Read CGD&rsquo;s results <a href="https://www.cgdev.org/blog/who-will-pay-lost-aid-what-sub-saharan-africas-2026-budgets-reveal" target="_blank" rel="noopener" onclick="event.stopPropagation()">here</a>.</p>
+            </div>
+          </article>
 
           <article class="stories-slide"
                    onclick="openLightbox('tariff_lightbox_v1.jpg',null,this)"
